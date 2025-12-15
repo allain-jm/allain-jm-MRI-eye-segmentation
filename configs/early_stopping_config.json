@@ -1,0 +1,29 @@
+{
+  "early_stopping": {
+    "enabled": true,
+    "monitor": "val_dice",
+    "mode": "max",
+    "patience": 30,
+    "min_delta": 0.001,
+    "restore_best_weights": true,
+    "verbose": true
+  },
+  "training_optimization": {
+    "max_epochs": 300,
+    "learning_rate_schedule": {
+      "initial_lr": 0.01,
+      "min_lr": 1e-06,
+      "patience": 20,
+      "factor": 0.5
+    },
+    "validation_frequency": 1,
+    "save_best_only": true,
+    "save_frequency": 10
+  },
+  "convergence_thresholds": {
+    "dice_plateau_threshold": 0.98,
+    "dice_improvement_threshold": 0.001,
+    "loss_plateau_threshold": 0.99,
+    "max_plateau_epochs": 20
+  }
+}

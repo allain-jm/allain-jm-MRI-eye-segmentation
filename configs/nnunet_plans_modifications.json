@@ -1,0 +1,25 @@
+{
+  "data_augmentation": {
+    "do_dummy_2d_data_aug": true,
+    "rotation_angle": 15.0,
+    "scale_range": [
+      0.9,
+      1.1
+    ],
+    "brightness_range": [
+      0.8,
+      1.2
+    ],
+    "contrast_range": [
+      0.8,
+      1.2
+    ],
+    "noise_std": 0.01
+  },
+  "training": {
+    "max_epochs": 80,
+    "early_stopping_patience": 15,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0001
+  }
+}

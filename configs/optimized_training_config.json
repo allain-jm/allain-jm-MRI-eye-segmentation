@@ -1,0 +1,61 @@
+{
+  "epochs": 80,
+  "early_stopping": {
+    "patience": 15,
+    "monitor": "val_loss",
+    "min_delta": 0.001
+  },
+  "learning_rate": {
+    "initial": 0.01,
+    "scheduler": "cosine",
+    "min_lr": 0.0001,
+    "warmup_epochs": 5
+  },
+  "data_augmentation": {
+    "rotation": {
+      "enabled": true,
+      "angle_range": [
+        -15,
+        15
+      ],
+      "probability": 0.8
+    },
+    "flip": {
+      "enabled": true,
+      "axes": [
+        0,
+        1
+      ],
+      "probability": 0.5
+    },
+    "scale": {
+      "enabled": true,
+      "scale_range": [
+        0.9,
+        1.1
+      ],
+      "probability": 0.7
+    },
+    "brightness": {
+      "enabled": true,
+      "factor_range": [
+        0.8,
+        1.2
+      ],
+      "probability": 0.6
+    },
+    "contrast": {
+      "enabled": true,
+      "factor_range": [
+        0.8,
+        1.2
+      ],
+      "probability": 0.6
+    },
+    "noise": {
+      "enabled": true,
+      "noise_std": 0.01,
+      "probability": 0.4
+    }
+  }
+}

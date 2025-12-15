@@ -1,0 +1,15 @@
+
+*.nii
+*.nii.gz
+*.dcm
+*.h5
+dataset/
+data/
+images/
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+env/
+venv/
